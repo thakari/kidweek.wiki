@@ -1,3 +1,3 @@
 # KidWeek wiki
 
-* [Environment]
+* [[Environment]]
