@@ -28,6 +28,6 @@
 * // validoi token
 * hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
 * // hae statukset
-* hae käyttäjän statukset ja poikkeukset kuukauden jokaiselle päivälle
+* hae käyttäjän statukset ja poikkeukset kuukauden jokaiselle päivälle kuten yllä
 * // palauta arvot
 * palauta vektori kuukauden päivien statuksista käyttäjälle
