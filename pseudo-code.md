@@ -7,12 +7,11 @@
 * hae patternin statusvektori
 * ota päivän status vektorin kohdasta kyselypäivä-luontipäivä mod vektorin pituus
 * // tarkista poikkeukset
-* hae uusin poikkeus, jossa alkupäivä pienempi tai sama kuin kyselypäivä ja loppupäivä pienempi tai sama kuin kyselypäivä
+* hae uusin poikkeus, jossa alkupäivä pienempi tai sama kuin kyselypäivä ja loppupäivä pienempi tai sama kuin kyselypäivä - jos ei löydy, skippaa muut
 * jos poikkeuksen status on in ja päivän status out ja kyselypäivä on poikkeuksen alkupäivä, päivän status on moving in
-* jos poikkeuksen status on in ja päivän status out ja kyselypäivä on poikkeuksen loppu, päivän status on moving out
-* jos poikkeuksen status on out ja päivän status in ja kyselypäivä on poikkeuksen alkupäivä, päivän status on moving out
-* jos poikkeuksen status on out ja päivän status in ja kyselypäivä on poikkeuksen loppu, päivän status on moving in
-* jos poikkeuksen status on in ja päivän status out, päivän status on in
-* jos poikkeuksen status on out ja päivän status in, päivän status on out
+* muuten jos poikkeuksen status on in ja päivän status out ja kyselypäivä on poikkeuksen loppu, päivän status on moving out
+* muuten jos poikkeuksen status on out ja päivän status in ja kyselypäivä on poikkeuksen alkupäivä, päivän status on moving out
+* muuten jos poikkeuksen status on out ja päivän status in ja kyselypäivä on poikkeuksen loppu, päivän status on moving in
+* muuten päivän status on poikkeuksen status
 * // palauta arvot
 * palauta nimi ja päivän status
