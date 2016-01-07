@@ -1,7 +1,7 @@
 # KidWeek wiki
 
 * [[Environment]]
-* Backend
-** [[Database]]
-** [[API]]
+### Backend
+* [[Database]]
+* [[API]]
 * [[Prototype]]
