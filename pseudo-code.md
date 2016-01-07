@@ -15,3 +15,19 @@
 * muuten päivän status on poikkeuksen status
 * // palauta arvot
 * palauta nimi ja päivän status
+
+### Hae kavereiden statukset (kyselypäivä)
+* // validoi token
+* hae fb:stä käyttäjän perustiedot ja kaverilista - jos ei löydy, palauta virhe 'väärä token'
+* // hae statukset
+* hae statukset ja poikkeukset kaikille kavereille kuten yllä
+* // palauta arvot
+* palauta vektori kavereiden nimistä ja statuksista
+
+### Hae kuukauden statukset (kuukausi, käyttäjä)
+* // validoi token
+* hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
+* // hae statukset
+* hae käyttäjän statukset ja poikkeukset kuukauden jokaiselle päivälle
+* // palauta arvot
+* palauta vektori kuukauden päivien statuksista käyttäjälle
