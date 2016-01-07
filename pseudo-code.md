@@ -31,3 +31,31 @@
 * hae käyttäjän statukset ja poikkeukset kuukauden jokaiselle päivälle kuten yllä
 * // palauta arvot
 * palauta vektori kuukauden päivien statuksista käyttäjälle
+
+### Hae poikkeukset (kuluva päivä)
+* // validoi token
+* hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
+* // hae poikkeukset (paitsi menneet)
+* hae käyttäjän exceptionit, joissa loppupäivä on suurempi tai sama kuin kuluva päivä
+* // palauta arvot
+* palauta vektori poikkeuksista: exception-id, alku, loppu, status
+
+### Lisää poikkeus (alku, loppu, status, kuluva päivä)
+* // validoi token
+* hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
+* // lisää poikkeus
+* lisää exception annetuilla arvoilla 
+* // hae poikkeukset (paitsi menneet)
+* hae käyttäjän exceptionit, joissa loppupäivä on suurempi tai sama kuin kuluva päivä
+* // palauta arvot
+* palauta vektori poikkeuksista: exception-id, alku, loppu, status
+
+### Poista poikkeus (exception-id, kuluva päivä)
+* // validoi token
+* hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
+* // poista poikkeus
+* poista exception annetuilla exception-id:llä 
+* // hae poikkeukset (paitsi menneet)
+* hae käyttäjän exceptionit, joissa loppupäivä on suurempi tai sama kuin kuluva päivä
+* // palauta arvot
+* palauta vektori poikkeuksista: exception-id, alku, loppu, status
