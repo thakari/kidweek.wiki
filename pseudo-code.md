@@ -40,6 +40,13 @@
 * // palauta arvot
 * palauta vektori poikkeuksista: exception-id, alku, loppu, status
 
+### Aseta jakso (päivä, jakson pituus, taulukko statuksista)
+* // validoi token
+* hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
+* // tallenna uusi jakso kantaan
+* 
+
+
 ### Lisää poikkeus (alku, loppu, status, kuluva päivä)
 * // validoi token
 * hae fb:stä käyttäjän perustiedot - jos ei löydy, palauta virhe 'väärä token'
