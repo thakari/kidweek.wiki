@@ -2,11 +2,11 @@
 
 ### General
 * [[Environment]]
+* [[Facebook things]]
 
 ### Backend
 * [[Database]]
 * [[API]]
-* [[pseudo-code]]
 
 ### Frontend
 * [[Prototype]]
